@@ -13,12 +13,6 @@ ${Type}                         Testing
 
 *** Keywords ***
     # Custom keyword block to perform product search and validation
-Search And Verify Product
-    [Arguments]                 ${item_name}
-    [Documentation]             Types search query into search bar and verifies product page.
-    TypeText                    Search                ${item_name}
-    ClickText                   ${item_name}
-    VerifyText                  ${item_name}          timeout=10
 
 
     #Commenting testing
@@ -47,4 +41,15 @@ Verify Web Shop Landing Page And Product Search
 
     # Call custom keyword block
     Search And Verify Product                         ${SEARCH_TERM}
+
+TestDTfuction
+    [Documentation]    Test Case created using the QEditor
+
+Search And Verify Product
+    [Arguments]                 ${item_name}
+    [Documentation]             Types search query into search bar and verifies product page.
+    TypeText                    Search                ${item_name}
+    ClickText                   ${item_name}
+    VerifyText                  ${item_name}          timeout=10
+
 
