@@ -40,7 +40,7 @@ Verify Web Shop Landing Page And Product Search
     VerifyText                  Products
 
     # Call custom keyword block
-    Search And Verify Product                         ${SEARCH_TERM}
+    Search And Verify Product                         ${TestDT1.V1}
 
 TestDTfuction
     [Documentation]    Test Case created using the QEditor
