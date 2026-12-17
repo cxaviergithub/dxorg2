@@ -12,15 +12,13 @@ ${SEARCH_TERM}                  Ask Google
 ${Type}                         Testing
 
 *** Keywords ***
+    # Custom keyword block to perform product search and validation
 Search And Verify Product
     [Arguments]                 ${item_name}
     [Documentation]             Types search query into search bar and verifies product page.
     TypeText                    Search                ${item_name}
     ClickText                   ${item_name}
     VerifyText                  ${item_name}          timeout=10
-    # Custom keyword block to perform product search and validation
-
-
 
     #Commenting testing
     #Commenting testing
@@ -47,6 +45,8 @@ Verify Web Shop Landing Page And Product Search
     VerifyText                  Products
 
     # Call custom keyword block
-    Search And Verify Product                         ${TestDt2.v4}
+    Search And Verify Product            ${TestDT1.V1}             
+
+
 
 
