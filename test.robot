@@ -45,7 +45,7 @@ Verify Web Shop Landing Page And Product Search
     VerifyText                  Products
 
     # Call custom keyword block
-    Search And Verify Product            ${TestDT1.V1}             
+    Search And Verify Product                        ${TestDT1.V1}           
 
 
 
