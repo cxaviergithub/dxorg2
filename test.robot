@@ -40,16 +40,6 @@ Verify Web Shop Landing Page And Product Search
     VerifyText                  Products
 
     # Call custom keyword block
-    Search And Verify Product                         ${TestDT1.V1}
-
-TestDTfuction
-    [Documentation]    Test Case created using the QEditor
-
-Search And Verify Product
-    [Arguments]                 ${item_name}
-    [Documentation]             Types search query into search bar and verifies product page.
-    TypeText                    Search                ${item_name}
-    ClickText                   ${item_name}
-    VerifyText                  ${item_name}          timeout=10
+    Search And Verify Product                         ${TestDt2.v4}
 
 
